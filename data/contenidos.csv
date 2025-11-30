@@ -1,0 +1,4 @@
+# tipo,id,titulo,anio,duracionMinutos,genero,calificacion,extra
+PELICULA,P001,El Padrino,1972,175,Crimen,9.2,Francis Ford Coppola
+SERIE,S001,Breaking Bad,2008,47,Drama,9.5,5
+DOCUMENTAL,D001,Planeta Tierra,2006,60,Naturaleza,9.4,Biomas
